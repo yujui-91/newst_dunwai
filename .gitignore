@@ -1,0 +1,13 @@
+# 預設忽略所有檔案與資料夾
+*
+
+# 允許 Git 進入所有子資料夾尋找檔案
+!*/
+
+# 僅允許追蹤 .py 和 .ipynb 檔案
+!*.py
+!*.ipynb
+
+# 保持追蹤 .gitignore 與 README（建議保留）
+!.gitignore
+!README.md
